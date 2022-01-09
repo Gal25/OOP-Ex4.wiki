@@ -11,7 +11,7 @@ Without any selection the defaulted case is 0.\
 
 Third open terminal from the folder and run and follow the command below:
 
-First command: _java -jar .\Ex4_Server_v0.0.jar\_
+First command: _java -jar .\Ex4_Server_v0.0.jar_\
 Second command: _java -jar .\Ex4_v1.0.jar_ 
 
 
