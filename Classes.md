@@ -74,11 +74,11 @@ __The auxiliary functions are divided into two areas:__
    * get_which_edge()
   
 
-*To implement the pyGame:*\
-  * scale()\
-  * my_scale()\
-  * draw_button()\
-  * init_button()\
+*To implement the pyGame:*
+  * scale()
+  * my_scale()
+  * draw_button()
+  * init_button()
   * stop()
 
   
