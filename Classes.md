@@ -70,7 +70,7 @@ The implementation was done by running the 'shortestPath' algorithm, based on th
 
 __The auxiliary functions are divided into two areas:__
 
-*To implement the efficient algorithm:*\
+*To implement the efficient algorithm:*
    * get_which_edge()
   
 
