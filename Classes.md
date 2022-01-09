@@ -71,15 +71,15 @@ The implementation was done by running the 'shortestPath' algorithm, based on th
 __The auxiliary functions are divided into two areas:__
 
 *To implement the efficient algorithm:*\
-   *get_which_edge()
+   * get_which_edge()
   
 
 *To implement the pyGame:*\
-  *scale()\
-  *my_scale()\
-  *draw_button()\
-  *init_button()\
-  *stop()
+  * scale()\
+  * my_scale()\
+  * draw_button()\
+  * init_button()\
+  * stop()
 
   
 
