@@ -12,5 +12,5 @@ The second part: is based on the visuals and optimization of the running algorit
 
 
 ## Simulation:
-![alt-text](image/ezgif.com-gif-maker.webm)
+
 
