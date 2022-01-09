@@ -28,7 +28,7 @@ The implementation of the the below algorithms based on the OOP-Ex3 project, but
 | remove_node(int) | Removes a node from the graph | Bool |
 | remove_edge(int, int) | Removes an edge from the graph | Bool |
 
-### __`More private functions:`__
+__`More private functions:`__
 **_getNode(int):_** Method that get the node ID in the dictionary of nodes.
 
 
