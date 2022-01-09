@@ -13,4 +13,4 @@ The second part: is based on the visuals and optimization of the running algorit
 
 ## Simulation:
 
-![Alt Text](https://github.com/Gal25/OOP-Ex4/blob/main/image/ezgif.com-gif-maker.webm)
+<img src="https://github.com/Gal25/OOP-Ex4/blob/main/image/ezgif.com-gif-maker.webm" width="40" height="40" />
