@@ -12,7 +12,6 @@ Without any selection the defaulted case is 0.
 Third open terminal from the folder and run and follow the command below:
 
 The command: _java -jar .\Ex4_Server_v0.0.jar <caseID>_\
-
-Make sure you run on the main file "StudentCode.py".
+And after you opened the server run the main class "StudentCode.py".
 
 And that's it, Enjoy!!!
