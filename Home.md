@@ -11,6 +11,11 @@ The first part: is based on algorithms we created in a previous project `OOP-Ex3
 The second part: is based on the visuals and optimization of the running algorithm graph using the same algorithms from the first part of the task.
 
 
+
+## UML:
+<img src="https://user-images.githubusercontent.com/92858287/148700534-434b5137-a09c-4807-a174-893be22b99e1.jpeg" width="500">
+
+
 ## Simulation:
 <img src="https://user-images.githubusercontent.com/92858287/148698995-a00a7b21-035d-4ddf-83be-a6d318715585.gif" width="500">
 
